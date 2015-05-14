@@ -10,6 +10,7 @@ cli screenshot
 ### CLI based preprocessing
 ## Theory
 ### The HMM
+
 model diagram
 ### The Genetic Algorithm
 program flow
